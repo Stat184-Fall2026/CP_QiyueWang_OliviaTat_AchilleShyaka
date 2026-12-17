@@ -23,6 +23,24 @@ Please refer to the following plans for the detailed data tidying and analysis s
 Main Goal:
 To compare U.S. crime rates in R, following a four-part workflow: tidy the raw dataset, filter and summarize the crime types we want to compare, plot a clean comparison graphic, and interpret the story behind the numbers.
 
+Needs:
+- OpenCrime data
+
+- R (and RStudio)
+
+- Various R add-ons – including tidyverse, jsonlite, ggplot2 and knitr.
+
+- Population statistics – used to determine (and compare) crime statistics.
+
+- Quarto – to produce a replicable exploratory data analysis document.
+
+- GitHub – to work together, manage and check code.
+
+- Effective team communication.
+
+- Correct referencing of data and figures (and provision of image alt texts).
+
+Steps:
 1. Tidy the Data in R
 Turn raw records into a clean table where every row is one observation and every column is one variable.
 
