@@ -300,17 +300,6 @@ As all the 7 crimes have the same scale the distribution for rape and murder and
 ### National Crime Trends related to population
 Here we analyse the evolution of national crime rates between 1979 and 2025. Rates are expressed per 100,000 people to adjust for variations in the size of the U.S. population – facilitating useful comparisons across time.
 ### National crime rates differences
-```{r}
-
----
-title: "Exploratory Data Analysis of U.S. Crime Over the Years"
-author: "Olivia Tat"
-format: pdf
-execute:
-  echo: false
-  warning: false
-  message: false
----
 
 ```{r}
 #| label: setup-crime-trends
@@ -587,7 +576,7 @@ Responsibility: When using the data, there is a need to state where the data com
 
 Ethics: The national counts used here do not identify individuals. However, the data still needs to be handles with care as to ensure it is used ethically. Unreported crimes and changing crime definitions can also affect results.
 
-
+```{r}
 #| label: tbl-national-crime-comparison
 #| tbl-cap: "National crime rates per 100,000 people in 1979 and 2025."
 
